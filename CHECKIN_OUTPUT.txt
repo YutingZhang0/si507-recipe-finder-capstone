@@ -1,0 +1,4 @@
+> python fetch_data.py
+Loaded 40 recipe records from TheMealDB.
+Saved cache to data\recipes.json
+
