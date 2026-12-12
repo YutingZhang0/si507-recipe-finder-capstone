@@ -30,7 +30,7 @@ Open `SPEC.md` Section 4 and read the bold sentence exactly.
 
 Then open `tests/test_index.py` at `test_falsification_line_index_matches_scan_on_checked_in_data`. Say:
 
-"This test uses direct scan as an independent oracle. It checks every distinct single ingredient and several multi-ingredient queries under both all and any modes. It would catch a missing posting, a wrong union or intersection, normalization drift, or inconsistent ranking."
+"This test uses direct scan as an independent search oracle. It checks every distinct single ingredient and several multi-ingredient queries under both all and any modes. It would catch a missing posting, a wrong union or intersection, or inconsistent ranking."
 
 Run:
 
