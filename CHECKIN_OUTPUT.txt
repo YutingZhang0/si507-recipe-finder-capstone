@@ -1,4 +1,4 @@
 > python fetch_data.py
-Loaded 40 recipe records from TheMealDB.
+Loaded 790 recipe records from TheMealDB.
+Initial letters fetched: abcdefghijklmnopqrstuvwxyz
 Saved cache to data\recipes.json
-
